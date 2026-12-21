@@ -1,8 +1,8 @@
 name: Refresh IG access token (weekly)
 
+# Schedule removed 2026-12-22: IG_ACCESS_TOKEN is now a non-expiring system user token.
+# Do not run this; it could replace that token with an expiring one.
 on:
-  schedule:
-    - cron: "0 3 * * 0"    # every Sunday 03:00 UTC = 08:30 IST
   workflow_dispatch:
 
 permissions:
