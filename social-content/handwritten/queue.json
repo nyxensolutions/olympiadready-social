@@ -130,6 +130,66 @@
       "folder": "batch-026-indian-geography",
       "scheduled": "2026-10-15",
       "posted": true
+    },
+    {
+      "folder": "batch-027-exponents",
+      "scheduled": "2026-12-27",
+      "posted": false
+    },
+    {
+      "folder": "batch-028-mean-median-mode",
+      "scheduled": "2026-12-28",
+      "posted": false
+    },
+    {
+      "folder": "batch-029-circles",
+      "scheduled": "2026-12-31",
+      "posted": false
+    },
+    {
+      "folder": "batch-030-interest",
+      "scheduled": "2027-01-03",
+      "posted": false
+    },
+    {
+      "folder": "batch-031-direction-sense",
+      "scheduled": "2027-01-04",
+      "posted": false
+    },
+    {
+      "folder": "batch-032-calendar",
+      "scheduled": "2027-01-07",
+      "posted": false
+    },
+    {
+      "folder": "batch-033-circulatory-system",
+      "scheduled": "2027-01-10",
+      "posted": false
+    },
+    {
+      "folder": "batch-034-sound",
+      "scheduled": "2027-01-11",
+      "posted": false
+    },
+    {
+      "folder": "batch-035-acids-bases-salts",
+      "scheduled": "2027-01-14",
+      "posted": false
+    },
+    {
+      "folder": "batch-036-indian-constitution",
+      "scheduled": "2027-01-17",
+      "posted": false
+    },
+    {
+      "folder": "batch-037-articles",
+      "scheduled": "2027-01-18",
+      "posted": false
+    },
+    {
+      "folder": "batch-038-idioms",
+      "scheduled": "2027-01-21",
+      "posted": false
     }
   ]
 }
