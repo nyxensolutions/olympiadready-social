@@ -5916,5 +5916,17 @@
     "igMediaId": "17969602941211892",
     "file": "content/quizzes/2026-12-23/morning-question.png",
     "at": "2026-12-23T06:57:02.362Z"
+  },
+  {
+    "slotKey": "2026-12-23-learn",
+    "type": "carousel",
+    "igMediaId": "18105544322531570",
+    "subject": "History",
+    "files": [
+      "content/learn/2026-12-23-slide-1.png",
+      "content/learn/2026-12-23-slide-2.png",
+      "content/learn/2026-12-23-slide-3.png"
+    ],
+    "at": "2026-12-23T13:27:30.231Z"
   }
 ]
