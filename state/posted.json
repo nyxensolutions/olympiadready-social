@@ -5958,5 +5958,14 @@
     "igMediaId": "17975603870962520",
     "file": "content/quizzes/2026-12-26/evening-question.png",
     "at": "2026-12-25T18:57:04.989Z"
+  },
+  {
+    "slotKey": "2026-12-25-answers",
+    "type": "image",
+    "igMediaId": "18256460107313539",
+    "files": [
+      "content/quizzes/2026-12-25/morning-answer.png"
+    ],
+    "at": "2026-12-26T13:56:55.135Z"
   }
 ]
