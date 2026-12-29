@@ -6030,5 +6030,14 @@
     "ytVideoId": "LC9BusxkVfQ",
     "file": "content/reels/2026-12-29.mp4",
     "at": "2026-12-29T10:58:27.570Z"
+  },
+  {
+    "slotKey": "2026-12-28-answers",
+    "type": "image",
+    "igMediaId": "18237243724334376",
+    "files": [
+      "content/quizzes/2026-12-28/morning-answer.png"
+    ],
+    "at": "2026-12-29T13:57:42.688Z"
   }
 ]
