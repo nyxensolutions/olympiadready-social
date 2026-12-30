@@ -6039,5 +6039,12 @@
       "content/quizzes/2026-12-28/morning-answer.png"
     ],
     "at": "2026-12-29T13:57:42.688Z"
+  },
+  {
+    "slotKey": "2026-12-30-morning",
+    "type": "image",
+    "igMediaId": "17997401985072730",
+    "file": "content/quizzes/2026-12-30/morning-question.png",
+    "at": "2026-12-30T06:57:14.282Z"
   }
 ]
