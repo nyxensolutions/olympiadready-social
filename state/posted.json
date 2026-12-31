@@ -6065,5 +6065,12 @@
     "igMediaId": "18194992126417556",
     "file": "content/reels/2026-12-31-handwritten.mp4",
     "at": "2026-12-31T08:02:55.237Z"
+  },
+  {
+    "slotKey": "2026-12-31-dyk-morning",
+    "type": "image",
+    "igMediaId": "18115360963903058",
+    "file": "content/dyk/2026-12-31-morning.png",
+    "at": "2026-12-31T08:56:55.711Z"
   }
 ]
