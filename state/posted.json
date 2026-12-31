@@ -6072,5 +6072,14 @@
     "igMediaId": "18115360963903058",
     "file": "content/dyk/2026-12-31-morning.png",
     "at": "2026-12-31T08:56:55.711Z"
+  },
+  {
+    "slotKey": "2026-12-30-answers",
+    "type": "image",
+    "igMediaId": "17952825657367615",
+    "files": [
+      "content/quizzes/2026-12-30/morning-answer.png"
+    ],
+    "at": "2026-12-31T13:56:53.469Z"
   }
 ]
